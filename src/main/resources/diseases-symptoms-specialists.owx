@@ -1,0 +1,1168 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/fmi/medical-domain"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/fmi/medical-domain">
+    <Prefix name="" IRI="http://www.semanticweb.org/fmi/medical-domain/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty IRI="#creator"/>
+        <Literal>Mihaela</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal xml:lang="en">Ontology for diseases, symptoms, body systems, treatments, and medical specialists.</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#AbdominalPainSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AcuteDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AllergicDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AllergyAndImmunologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AntibioticTherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AntiviralTherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BacterialDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BodySystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BradykinesiaSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CardiologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CardiovascularDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CardiovascularSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChestPainSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChronicDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommonColdDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoughSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DermatologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DermatomyositisDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DiabetesMellitusDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DigestiveSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Disease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DizzinessSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DomainConcept"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EndocrineDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EndocrineSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EndocrinologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FatigueSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FeverSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GastroenterologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GastrointestinalDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GeneralPractitioner"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GottronPapulesSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HallucinationsSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HeadacheSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HypertensionDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InfectiousDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InfluenzaDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InsulinTherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KayserFleischerRingSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KoplikSpotsSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LossOfSmellSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MeaslesDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicalSpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MildSeverity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ModerateSeverity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NervousSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NeurologicalDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NeurologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ParkinsonSDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PathognomonicSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Patient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PneumoniaDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PsychiatristMedicalSpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PulmonologySpecialist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RashSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RespiratoryDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RespiratorySystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SchizophreniaDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SevereSeverity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Severity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ShortnessOfBreathSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SkinDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SkinSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SoreThroatSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Symptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Treatment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TremorSymptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ViralDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WilsonDisease"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasSymptom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isTreatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affectsBodySystem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRecommendedTreatment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSeverity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSymptom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAffectedByDisease"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isSymptomOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isTreatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#managesBodySystem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#needsReferralTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#treatsDisease"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasICDCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTypicalDurationDays"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasUrgencyLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isPathognomonic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrCardioIvanov"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrEndocrineDimitrova"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrPulmoPetrova"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ExamplePatient1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ExamplePatient2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HighSeverity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LowSeverity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MediumSeverity"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#creator"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#CardiovascularDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#CardiovascularSystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#EndocrineDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#EndocrineSystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#GastrointestinalDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#DigestiveSystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#NeurologicalDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#NervousSystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#PathognomonicSymptom"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Symptom"/>
+            <DataHasValue>
+                <DataProperty IRI="#isPathognomonic"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+            </DataHasValue>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#RespiratoryDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#RespiratorySystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#SkinDisease"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Disease"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#affectsBodySystem"/>
+                <Class IRI="#SkinSystem"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AbdominalPainSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AcuteDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AllergicDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AllergyAndImmunologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AntibioticTherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AntiviralTherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BacterialDisease"/>
+        <Class IRI="#InfectiousDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BodySystem"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BradykinesiaSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CardiologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CardiovascularSystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChestPainSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChronicDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommonColdDisease"/>
+        <Class IRI="#ViralDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommonColdDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#CoughSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommonColdDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#SoreThroatSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoughSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DermatologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DermatomyositisDisease"/>
+        <Class IRI="#ChronicDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DermatomyositisDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#GottronPapulesSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DermatomyositisDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#RashSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DermatomyositisDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#DermatologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiabetesMellitusDisease"/>
+        <Class IRI="#ChronicDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiabetesMellitusDisease"/>
+        <Class IRI="#EndocrineDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiabetesMellitusDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasRecommendedTreatment"/>
+            <Class IRI="#InsulinTherapy"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiabetesMellitusDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#FatigueSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiabetesMellitusDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#EndocrinologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DigestiveSystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Disease"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DizzinessSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EndocrineSystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EndocrinologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FatigueSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FeverSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GastroenterologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GeneralPractitioner"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GottronPapulesSymptom"/>
+        <Class IRI="#PathognomonicSymptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HallucinationsSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HeadacheSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HypertensionDisease"/>
+        <Class IRI="#CardiovascularDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HypertensionDisease"/>
+        <Class IRI="#ChronicDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HypertensionDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#DizzinessSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HypertensionDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#CardiologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfectiousDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <Class IRI="#AcuteDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <Class IRI="#ViralDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#CoughSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#FatigueSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#FeverSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfluenzaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#GeneralPractitioner"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InsulinTherapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KayserFleischerRingSymptom"/>
+        <Class IRI="#PathognomonicSymptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KoplikSpotsSymptom"/>
+        <Class IRI="#PathognomonicSymptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LossOfSmellSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <Class IRI="#AcuteDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <Class IRI="#ViralDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#CoughSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#FeverSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#KoplikSpotsSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#RashSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MeaslesDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#GeneralPractitioner"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MedicalSpecialist"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MildSeverity"/>
+        <Class IRI="#Severity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ModerateSeverity"/>
+        <Class IRI="#Severity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NervousSystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NeurologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <Class IRI="#NeurologicalDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#BradykinesiaSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#LossOfSmellSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#TremorSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParkinsonSDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#NeurologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PathognomonicSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Patient"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <Class IRI="#AcuteDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <Class IRI="#RespiratoryDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasRecommendedTreatment"/>
+            <Class IRI="#AntibioticTherapy"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#FeverSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#ShortnessOfBreathSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PneumoniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#PulmonologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PsychiatristMedicalSpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PulmonologySpecialist"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RashSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RespiratorySystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SchizophreniaDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SchizophreniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#HallucinationsSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SchizophreniaDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#PsychiatristMedicalSpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SevereSeverity"/>
+        <Class IRI="#Severity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Severity"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ShortnessOfBreathSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SkinSystem"/>
+        <Class IRI="#BodySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SoreThroatSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Symptom"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Treatment"/>
+        <Class IRI="#DomainConcept"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TremorSymptom"/>
+        <Class IRI="#Symptom"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ViralDisease"/>
+        <Class IRI="#InfectiousDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WilsonDisease"/>
+        <Class IRI="#ChronicDisease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WilsonDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasSymptom"/>
+            <Class IRI="#KayserFleischerRingSymptom"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WilsonDisease"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isTreatedBy"/>
+            <Class IRI="#GastroenterologySpecialist"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#CardiologySpecialist"/>
+        <NamedIndividual IRI="#DrCardioIvanov"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EndocrinologySpecialist"/>
+        <NamedIndividual IRI="#DrEndocrineDimitrova"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PulmonologySpecialist"/>
+        <NamedIndividual IRI="#DrPulmoPetrova"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#ExamplePatient1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#ExamplePatient2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SevereSeverity"/>
+        <NamedIndividual IRI="#HighSeverity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MildSeverity"/>
+        <NamedIndividual IRI="#LowSeverity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ModerateSeverity"/>
+        <NamedIndividual IRI="#MediumSeverity"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#needsReferralTo"/>
+        <NamedIndividual IRI="#ExamplePatient1"/>
+        <NamedIndividual IRI="#DrPulmoPetrova"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#needsReferralTo"/>
+        <NamedIndividual IRI="#ExamplePatient2"/>
+        <NamedIndividual IRI="#DrEndocrineDimitrova"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasName"/>
+        <NamedIndividual IRI="#DrCardioIvanov"/>
+        <Literal>Dr. Ivan Ivanov</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasName"/>
+        <NamedIndividual IRI="#DrEndocrineDimitrova"/>
+        <Literal>Dr. Maria Dimitrova</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasName"/>
+        <NamedIndividual IRI="#DrPulmoPetrova"/>
+        <Literal>Dr. Elena Petrova</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#affectsBodySystem"/>
+        <ObjectProperty IRI="#isAffectedByDisease"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <ObjectProperty IRI="#isSymptomOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <ObjectProperty IRI="#treatsDisease"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasSeverity"/>
+    </FunctionalObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affectsBodySystem"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasRecommendedTreatment"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSeverity"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <Class IRI="#Symptom"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#managesBodySystem"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#needsReferralTo"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#treatsDisease"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affectsBodySystem"/>
+        <Class IRI="#BodySystem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasRecommendedTreatment"/>
+        <Class IRI="#Treatment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSeverity"/>
+        <Class IRI="#Severity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSymptom"/>
+        <Class IRI="#Symptom"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSymptomOf"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#managesBodySystem"/>
+        <Class IRI="#BodySystem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#needsReferralTo"/>
+        <Class IRI="#MedicalSpecialist"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#treatsDisease"/>
+        <Class IRI="#Disease"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasICDCode"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasTypicalDurationDays"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#hasUrgencyLevel"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#isPathognomonic"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasICDCode"/>
+        <Class IRI="#Disease"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasName"/>
+        <Class IRI="#DomainConcept"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTypicalDurationDays"/>
+        <Class IRI="#Disease"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasUrgencyLevel"/>
+        <Class IRI="#Disease"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isPathognomonic"/>
+        <Class IRI="#Symptom"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasICDCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTypicalDurationDays"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasUrgencyLevel"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isPathognomonic"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BradykinesiaSymptom</IRI>
+        <Literal>Bradykinesia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DermatomyositisDisease</IRI>
+        <Literal xml:lang="en">Dermatomyositis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Disease</IRI>
+        <Literal xml:lang="en">Disease</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GottronPapulesSymptom</IRI>
+        <Literal xml:lang="en">Gottron papules</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HallucinationsSymptom</IRI>
+        <Literal>Hallucinations</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#KayserFleischerRingSymptom</IRI>
+        <Literal xml:lang="en">Kayser-Fleischer ring</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#KoplikSpotsSymptom</IRI>
+        <Literal xml:lang="en">Koplik spots</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LossOfSmellSymptom</IRI>
+        <Literal>Loss of smell</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MeaslesDisease</IRI>
+        <Literal xml:lang="en">Measles</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MedicalSpecialist</IRI>
+        <Literal xml:lang="en">Medical specialist</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PathognomonicSymptom</IRI>
+        <Literal xml:lang="en">Symptom class for findings marked with isPathognomonic true.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PathognomonicSymptom</IRI>
+        <Literal xml:lang="en">Pathognomonic symptom</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PsychiatristMedicalSpecialist</IRI>
+        <Literal>Psychiatrist</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SchizophreniaDisease</IRI>
+        <Literal>Schizophrenia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Symptom</IRI>
+        <Literal xml:lang="en">Symptom</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TremorSymptom</IRI>
+        <Literal>Tremor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#WilsonDisease</IRI>
+        <Literal xml:lang="en">Wilson disease</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasUrgencyLevel</IRI>
+        <Literal xml:lang="en">Integer scale from 1 to 5, where 5 indicates the highest urgency in this ontology.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#isPathognomonic</IRI>
+        <Literal xml:lang="en">Boolean marker showing whether a symptom is considered pathognomonic in this ontology.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#needsReferralTo</IRI>
+        <Literal xml:lang="en">Links a patient example to a recommended specialist example. It is not intended as medical advice.</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
