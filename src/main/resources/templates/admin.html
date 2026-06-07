@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClinIQ Admin</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="page">
+    <section class="hero shell-box">
+        <p class="eyebrow">ClinIQ</p>
+        <h1>Ontology admin page</h1>
+        <p class="lead">Add new symptoms or diseases directly into the ontology file from the browser.</p>
+        <a class="link-button" href="/">Back to diagnosis</a>
+    </section>
+
+    <p class="success" th:if="${message != null}" th:text="${message}"></p>
+    <p class="error" th:if="${errorMessage != null}" th:text="${errorMessage}"></p>
+
+    <div class="grid two-columns">
+        <section class="card">
+            <h2>Add symptom</h2>
+            <form method="post" action="/admin/ontology/symptoms" class="stack">
+                <input type="text" name="displayName" placeholder="Headache" required>
+                <button type="submit">Add symptom</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Add specialist</h2>
+            <form method="post" action="/admin/ontology/specialists" class="stack">
+                <input type="text" name="displayName" placeholder="Neurologist" required>
+
+                <div>
+                    <h3>Body systems</h3>
+                    <div class="chip-grid scroll-box">
+                        <label class="chip" th:each="bs : ${snapshot.bodySystems}">
+                            <input type="checkbox" name="bodySystemCodes" th:value="${bs.code}">
+                            <span th:text="${bs.displayName}">System</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit">Add specialist</button>
+            </form>
+        </section>
+    </div>
+
+    <div class="grid two-columns">
+        <section class="card">
+            <h2>Add disease</h2>
+            <form method="post" action="/admin/ontology/diseases" class="stack">
+                <input type="text" name="displayName" placeholder="Migraine" required>
+                <select name="specialistCode" required>
+                    <option value="" disabled selected>Select a specialist</option>
+                    <option th:each="sp : ${snapshot.specialists}" th:value="${sp.code}" th:text="${sp.displayName}">Specialist</option>
+                </select>
+
+                <div>
+                    <h3>Body systems</h3>
+                    <div class="chip-grid scroll-box">
+                        <label class="chip" th:each="bs : ${snapshot.bodySystems}">
+                            <input type="checkbox" name="bodySystemCodes" th:value="${bs.code}">
+                            <span th:text="${bs.displayName}">System</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Symptoms</h3>
+                    <div class="chip-grid scroll-box">
+                        <label class="chip" th:each="symptom : ${snapshot.symptoms}">
+                            <input type="checkbox" name="symptomCodes" th:value="${symptom.code}">
+                            <span th:text="${symptom.displayName}">Symptom</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit">Add disease</button>
+            </form>
+        </section>
+    </div>
+
+    <section class="card">
+        <h2>Current ontology data</h2>
+        <div class="grid two-columns">
+            <div>
+                <h3>Symptoms</h3>
+                <p class="muted" th:if="${#lists.isEmpty(snapshot.symptoms)}">No symptoms yet.</p>
+                <ul class="item-list" th:if="${!#lists.isEmpty(snapshot.symptoms)}">
+                    <li th:each="item : ${snapshot.symptoms}" class="item-row">
+                        <span th:text="${item.displayName}">Symptom</span>
+                        <form method="post" action="/admin/ontology/symptoms/delete" class="inline-form">
+                            <input type="hidden" name="code" th:value="${item.code}">
+                            <button type="submit" class="delete-button">Delete</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3>Diseases</h3>
+                <p class="muted" th:if="${#lists.isEmpty(snapshot.diseases)}">No diseases yet.</p>
+                <ul class="item-list" th:if="${!#lists.isEmpty(snapshot.diseases)}">
+                    <li th:each="item : ${snapshot.diseases}" class="item-row">
+                        <span th:text="${item.displayName}">Disease</span>
+                        <form method="post" action="/admin/ontology/diseases/delete" class="inline-form">
+                            <input type="hidden" name="code" th:value="${item.code}">
+                            <button type="submit" class="delete-button">Delete</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3>Specialists</h3>
+                <p class="muted" th:if="${#lists.isEmpty(snapshot.specialists)}">No specialists yet.</p>
+                <ul class="item-list" th:if="${!#lists.isEmpty(snapshot.specialists)}">
+                    <li th:each="item : ${snapshot.specialists}" class="item-row">
+                        <span th:text="${item.displayName}">Specialist</span>
+                        <form method="post" action="/admin/ontology/specialists/delete" class="inline-form">
+                            <input type="hidden" name="code" th:value="${item.code}">
+                            <button type="submit" class="delete-button">Delete</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

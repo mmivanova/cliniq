@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClinIQ</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="page">
+    <section class="hero shell-box">
+        <p class="eyebrow">ClinIQ</p>
+        <h1>Simple diagnosis page</h1>
+        <p class="lead">Choose symptoms, send them to the backend, and see the top 3 possible diseases.</p>
+        <a class="link-button" href="/admin/ontology">Open ontology admin</a>
+    </section>
+
+    <section class="card">
+        <form method="post" action="/diagnose" class="stack">
+            <div>
+                <h2>Symptoms</h2>
+                <div class="chip-grid">
+                    <label class="chip" th:each="symptom : ${allSymptoms}">
+                        <input type="checkbox"
+                               name="symptoms"
+                               th:value="${symptom}"
+                               th:checked="${selectedSymptoms != null and #lists.contains(selectedSymptoms, symptom)}">
+                        <span th:text="${symptom}">Symptom</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit">Diagnose</button>
+                <a class="button secondary" href="/">Clear</a>
+            </div>
+        </form>
+    </section>
+
+    <p class="error" th:if="${errorMessage != null}" th:text="${errorMessage}"></p>
+
+    <section class="card" th:if="${result != null}">
+        <h2>Result</h2>
+        <p th:text="${result.summary}">Summary</p>
+
+        <div class="info-box">
+            <h3>Recommended specialist</h3>
+            <strong th:text="${result.specialist.displayName}">Specialist</strong>
+            <p th:text="${result.specialist.department}">Department</p>
+            <p th:text="${result.specialist.contact}">Contact</p>
+        </div>
+
+        <div class="grid">
+            <article class="result-card" th:each="disease, stat : ${result.topDiseases}">
+                <span class="rank" th:text="${'#' + (stat.index + 1)}">#1</span>
+                <h3 th:text="${disease.diseaseName}">Disease</h3>
+                <p><strong>Score:</strong> <span th:text="${disease.score}">0</span></p>
+                <p th:text="${disease.rationale}">Rationale</p>
+                <p>
+                    <strong>Matches:</strong>
+                    <span th:if="${#lists.isEmpty(disease.matchedSymptoms)}">none</span>
+                    <span th:if="${!#lists.isEmpty(disease.matchedSymptoms)}">
+                        <span th:each="symptom, stat : ${disease.matchedSymptoms}">
+                            <span th:text="${symptom}">Symptom</span><span th:if="${!stat.last}">, </span>
+                        </span>
+                    </span>
+                </p>
+                <p><strong>Specialist:</strong> <span th:text="${disease.specialistName}">Specialist</span></p>
+            </article>
+        </div>
+    </section>
+</main>
+</body>
+</html>
