@@ -64,7 +64,7 @@ public class OntologyAdminController {
     ) {
         try {
             knowledgeBase.deleteSpecialist(code);
-            redirectAttributes.addFlashAttribute("message", "Specialist deleted.");
+            redirectAttributes.addFlashAttribute("message", "Specialist deleted successfully.");
         } catch (IllegalArgumentException exception) {
             redirectAttributes.addFlashAttribute("errorMessage", exception.getMessage());
         }
